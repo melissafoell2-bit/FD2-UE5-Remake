@@ -1,0 +1,2 @@
+addeb4944ab9944bb6e3bcc0263a51b3729d0624f4cdcd0d044d081c4e07d170  DragonSwords-v217-Win64.zip
+aad61eaee4efaca3d729e6a698393b598dffd066cf293a64ab0c16214bcc5c06  DragonSwords-v217-Mac-arm64.zip

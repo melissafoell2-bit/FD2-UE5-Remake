@@ -1,0 +1,21 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Never commit huge release archives, personal saves, or UE build outputs
+*.zip
+*.zip.*
+*.7z
+*.rar
+*.fd2
+*.fd2.previous
+*.log
+*.dmp
+*.pdb
+Saved/
+Intermediate/
+Binaries/
+DerivedDataCache/
+Builds/
+work/
