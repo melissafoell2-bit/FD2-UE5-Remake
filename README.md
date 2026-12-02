@@ -170,6 +170,32 @@ aad61eaee4efaca3d729e6a698393b598dffd066cf293a64ab0c16214bcc5c06  DragonSwords-v
 
 ---
 
+## 源码结构与编译说明（Source Code）
+
+本仓库已完整开源项目的 **C++20 源码（`Source/`）、引擎配置文件（`Config/`）与工程定义（`DragonSwords.uproject`）**，共 540 个源码与配置文件：
+
+```text
+FD2-UE5-Remake/
+├── DragonSwords.uproject     # Unreal Engine 5.8 工程文件（跨平台干净配置，无闭源插件硬依赖）
+├── Config/                   # 通用与双端渲染/音频/打包配置（Default* / MacEngine / WindowsEngine）
+└── Source/
+    ├── Fd2Core/              # 纯 C++20 核心战棋规则引擎（状态机、战斗数值、存档与规则逻辑）
+    ├── Fd2Game/              # 规则层与 UE5 桥接（城镇/剧情/大地图/存档池/音频桥接）
+    ├── DragonSwords/         # UE5 3D 演出层（战斗导演、战棋表现、Houdini OpenVDB/Niagara 法术、
+    │                         #   OggOpus/FLAC BGM 解码、BC7 UI 容器、MetalFX/超分桥接与自动化回归测试）
+    ├── DragonSwords.Target.cs
+    └── DragonSwordsEditor.Target.cs
+```
+
+### 开发者编译环境
+- **引擎版本**：Epic 官方 Installed **Unreal Engine 5.8**（C++20）
+- **Windows**：Visual Studio 2022（MSVC 14.44+）+ Windows 10/11 SDK
+- **macOS**：Xcode 16+（Apple Silicon arm64，原生链接 Metal / MetalFX）
+- **音频解码**：`DragonMusic` 直接静态链接 UE 5.8 内置的官方 Xiph.org `libOpus`（BSD 3-Clause），开箱即可编译
+- **资源说明**：受 Git 仓库体积限制，90+ GB 的 3D 场景/模型/VDB 体积云/动画与音频 `.uasset` 美术资产未上传至 Git，完整可玩资源已包含在上方夸克网盘发行的双端独立压缩包中；Windows 版可选的 NVIDIA DLSS / Streamline 与 AMD FSR / Anti-Lag 2 插件需由开发者自行从各自官网下载官方 SDK 放入 `Plugins/` 后启用。
+
+---
+
 ## 问题反馈与交流
 
 试玩过程中如果遇到任何穿帮、卡顿、剧情触发或显卡兼容问题，欢迎直接在本仓库提交 **[Issues](https://github.com/melissafoell2-bit/FD2-UE5-Remake/issues/new/choose)**，尽量附上：
@@ -183,4 +209,4 @@ aad61eaee4efaca3d729e6a698393b598dffd066cf293a64ab0c16214bcc5c06  DragonSwords-v
 
 - 本项目为致敬 1995 年经典战棋名作《炎龙骑士团2：黄金城之谜》的**个人与社区开源免费重制项目**，完全免费分享给大家游玩与交流，**严禁用于任何形式的商业销售、付费打包或倒卖**。
 - 原作相关角色设定、剧情与知识产权归原版权方所有。
-- 本仓库文档与发布脚本采用 [MIT License](LICENSE) 开源。
+- 本仓库内的原创 C++ 源码、配置文件与文档采用 [MIT License](LICENSE) 开源；第三方引擎与开源库许可说明见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。

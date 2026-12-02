@@ -1,5 +1,11 @@
 # 更新日志（Changelog）
 
+## 2026-12-02 — 完整 C++20 源码与配置开源
+
+- 公开全部干净的 **`Source/`**（`Fd2Core`、`Fd2Game`、`DragonSwords` 三大模块及自动化测试）、**`Config/`**（双端渲染/打包配置）与 **`DragonSwords.uproject`**（共 540 个源码与配置文件，约 `7.43 MB`）；
+- 移除测试脚本中 1 处本地磁盘路径并改为跨平台 `ProjectSavedDir()/Temp`；
+- 补充 `README.md` 源码架构与编译说明及 `THIRD_PARTY_NOTICES.md`。
+
 ## v217（2026-11-30）— 首个公开开源双端独立发行版
 
 ### 发行特性

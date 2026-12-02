@@ -1,0 +1,167 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "FD2 remake for macOS and Windows; source rules and accepted CC art integration.",
+  "Modules": [
+    {
+      "Name": "Fd2Core",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "Fd2Game",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "DragonSwords",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "Niagara",
+      "Enabled": true
+    },
+    {
+      "Name": "GeometryCache",
+      "Enabled": true
+    },
+    {
+      "Name": "ProceduralMeshComponent",
+      "Enabled": true
+    },
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Name": "EditorScriptingUtilities",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Name": "NNEDenoiser",
+      "Enabled": false
+    },
+    {
+      "Name": "NNERuntimeORT",
+      "Enabled": false
+    },
+    {
+      "Name": "Paper2D",
+      "Enabled": false
+    },
+    {
+      "Name": "SpeedTreeImporter",
+      "Enabled": false
+    },
+    {
+      "Name": "PCG",
+      "Enabled": false
+    },
+    {
+      "Name": "IKRig",
+      "Enabled": false
+    },
+    {
+      "Name": "ChaosVD",
+      "Enabled": false
+    },
+    {
+      "Name": "MediaPlate",
+      "Enabled": false
+    },
+    {
+      "Name": "GLTFExporter",
+      "Enabled": false
+    },
+    {
+      "Name": "DatasmithContent",
+      "Enabled": false
+    },
+    {
+      "Name": "MetaHumanSDK",
+      "Enabled": false
+    },
+    {
+      "Name": "GameplayCameras",
+      "Enabled": false
+    },
+    {
+      "Name": "AndroidFileServer",
+      "Enabled": false
+    },
+    {
+      "Name": "Bridge",
+      "Enabled": false
+    },
+    {
+      "Name": "OnlineSubsystem",
+      "Enabled": false
+    },
+    {
+      "Name": "OnlineSubsystemUtils",
+      "Enabled": false
+    },
+    {
+      "Name": "OnlineSubsystemNull",
+      "Enabled": false
+    },
+    {
+      "Name": "AndroidDeviceProfileSelector",
+      "Enabled": false
+    },
+    {
+      "Name": "IOSDeviceProfileSelector",
+      "Enabled": false
+    },
+    {
+      "Name": "LinuxDeviceProfileSelector",
+      "Enabled": false
+    },
+    {
+      "Name": "MobilePatchingUtils",
+      "Enabled": false
+    },
+    {
+      "Name": "ResonanceAudio",
+      "Enabled": false
+    },
+    {
+      "Name": "Synthesis",
+      "Enabled": false
+    },
+    {
+      "Name": "Metasound",
+      "Enabled": false
+    },
+    {
+      "Name": "ActorSequence",
+      "Enabled": false
+    },
+    {
+      "Name": "CameraShakePreviewer",
+      "Enabled": false
+    },
+    {
+      "Name": "LightMixer",
+      "Enabled": false
+    },
+    {
+      "Name": "ObjectMixer",
+      "Enabled": false
+    },
+    {
+      "Name": "AnimatorKit",
+      "Enabled": false
+    }
+  ]
+}
